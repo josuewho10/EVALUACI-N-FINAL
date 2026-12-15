@@ -36,7 +36,7 @@ mvn spring-boot:run
 
 La API queda en `http://localhost:8080`. Puedes comprobar su estado en `GET /api/health`. La tabla se crea o actualiza al iniciar el backend.
 
-Variables disponibles: `SERVER_PORT`, `DB_URL`, `DB_USER`, `DB_PASSWORD`, `JWT_SECRET`, `JWT_EXPIRATION_MS` y `FRONTEND_URL`. El secreto incluido sirve solo para desarrollo local; define uno aleatorio de al menos 32 caracteres antes de desplegar la aplicación.
+Variables disponibles: `SERVER_PORT`, `DB_URL`, `DB_USER`, `DB_PASSWORD`, `JWT_SECRET`, `JWT_EXPIRATION_MS` y `FRONTEND_URLS` (lista separada por comas). El secreto incluido sirve solo para desarrollo local; define uno aleatorio de al menos 32 caracteres antes de desplegar la aplicación.
 
 ## Iniciar el frontend
 
