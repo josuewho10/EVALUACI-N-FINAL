@@ -71,7 +71,7 @@ Los campos requeridos del estudiante son `code`, `firstName`, `lastName` y `emai
 
 ## Commits de la práctica
 
-El historial local está separado en 11 commits funcionales para identificar la base del proyecto, autenticación, CRUD, interfaz e integración. Para publicarlos en GitHub cuando quieras:
+El historial local está separado en 12 commits funcionales para identificar la base del proyecto, autenticación, CRUD, interfaz e integración. Para publicarlos en GitHub cuando quieras:
 
 ```bash
 git push -u origin main
