@@ -19,6 +19,14 @@ docker compose up -d mysql
 
 La configuración local crea `evaluacion_db` en `localhost:3306`, usuario `evaluacion` y contraseña `evaluacion`. Para usar otra instancia, configura `DB_URL`, `DB_USER` y `DB_PASSWORD`.
 
+El script de creación del esquema está en `backend/database/schema.sql`. Con el contenedor MySQL iniciado, puedes ejecutarlo desde PowerShell así:
+
+```powershell
+Get-Content -Raw backend/database/schema.sql | docker exec -i evaluacion-final-mysql mysql -uroot -proot
+```
+
+El script es idempotente: puedes volver a ejecutarlo y conserva los registros existentes.
+
 ## Iniciar el backend
 
 ```bash
